@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysevent_script_action">
+    <sysevent_script_action action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition_script/>
+        <description/>
+        <event_name>x_1551223_incide_0.incident.demo</event_name>
+        <name>Incident Event Demo</name>
+        <order>100</order>
+        <script><![CDATA[// Runs asynchronously when the event is processed
+gs.info('[Incident Event Demo] Event received for incident: ' + event.parm1 + ' by user ' + event.user_id);]]></script>
+        <synchronous>false</synchronous>
+        <sys_class_name>sysevent_script_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-03 03:53:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c350368283fab210bb81cfc0deaad33e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Incident Event Demo</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Incident Event Demo" source="x_1551223_incide_0">666ee28e83bab210bb81cfc0deaad3f9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Incident Event Demo">666ee28e83bab210bb81cfc0deaad3f9</sys_scope>
+        <sys_update_name>sysevent_script_action_c350368283fab210bb81cfc0deaad33e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-03 03:53:06</sys_updated_on>
+    </sysevent_script_action>
+</record_update>
