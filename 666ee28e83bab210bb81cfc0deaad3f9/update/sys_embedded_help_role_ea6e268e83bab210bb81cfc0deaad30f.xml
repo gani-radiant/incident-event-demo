@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_1551223_incide_0.admin" name="x_1551223_incide_0.admin">e26e268e83bab210bb81cfc0deaad30a</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-03 03:43:42</sys_created_on>
+        <sys_id>ea6e268e83bab210bb81cfc0deaad30f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>e26e268e83bab210bb81cfc0deaad30a</sys_name>
+        <sys_package display_value="Incident Event Demo" source="x_1551223_incide_0">666ee28e83bab210bb81cfc0deaad3f9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Incident Event Demo">666ee28e83bab210bb81cfc0deaad3f9</sys_scope>
+        <sys_update_name>sys_embedded_help_role_ea6e268e83bab210bb81cfc0deaad30f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-03 03:43:42</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
